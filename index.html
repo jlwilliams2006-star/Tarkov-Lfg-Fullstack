@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarkov LFG | Retro Network</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="header">
+    <h1>[ TARKOV NETWORK ]</h1>
+    <nav>
+        <a href="#lfg-board">LFG Board</a>
+        <a href="#create-profile">Create Profile</a>
+        <a href="#" id="login-link">Login / Register</a>
+    </nav>
+</div>
+
+<main>
+
+<section id="lfg-board">
+    <h2>Active LFG Channels</h2>
+</section>
+
+<section id="create-profile">
+    <h2>Create Your Character Profile</h2>
+
+    <form id="profile-form">
+        <input type="text" id="username" placeholder="Username" required><br><br>
+        <input type="number" id="level" placeholder="Level" required><br><br>
+        <input type="number" id="survivalRate" placeholder="Survival Rate %" required><br><br>
+        <input type="text" id="favoriteGun" placeholder="Favorite Gun"><br><br>
+
+        <button type="submit">Save Profile</button>
+    </form>
+
+    <p id="profile-status"></p>
+</section>
+
+<div id="profile-display" class="hidden">
+    <h2>Welcome, <span id="display-username"></span></h2>
+    <p>Level: <span id="display-level"></span></p>
+    <p>Survival Rate: <span id="display-survivalRate"></span></p>
+    <p>Favorite Gun: <span id="display-gun"></span></p>
+</div>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
